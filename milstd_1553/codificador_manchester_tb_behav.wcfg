@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="manchester_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="manchester_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="126.250001 us"></ZoomEndTime>
+      <Cursor1Time time="126.250000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="217"></NameColumnWidth>
+      <ValueColumnWidth column_width="74"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="12" />
+   <wvobject fp_name="/manchester_tb/COD/estado" type="array">
+      <obj_property name="ElementShortName">estado[1:0]</obj_property>
+      <obj_property name="ObjectShortName">estado[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/COD/contador" type="array">
+      <obj_property name="ElementShortName">contador[5:0]</obj_property>
+      <obj_property name="ObjectShortName">contador[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/COD/indice_bit" type="array">
+      <obj_property name="ElementShortName">indice_bit[3:0]</obj_property>
+      <obj_property name="ObjectShortName">indice_bit[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/COD/dados_reg" type="array">
+      <obj_property name="ElementShortName">dados_reg[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dados_reg[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/COD/sync_reg" type="logic">
+      <obj_property name="ElementShortName">sync_reg</obj_property>
+      <obj_property name="ObjectShortName">sync_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/COD/paridade" type="logic">
+      <obj_property name="ElementShortName">paridade</obj_property>
+      <obj_property name="ObjectShortName">paridade</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/DEC/estado" type="array">
+      <obj_property name="ElementShortName">estado[1:0]</obj_property>
+      <obj_property name="ObjectShortName">estado[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/DEC/contador" type="array">
+      <obj_property name="ElementShortName">contador[5:0]</obj_property>
+      <obj_property name="ObjectShortName">contador[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/DEC/indice_bit" type="array">
+      <obj_property name="ElementShortName">indice_bit[3:0]</obj_property>
+      <obj_property name="ObjectShortName">indice_bit[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/DEC/dados_reg" type="array">
+      <obj_property name="ElementShortName">dados_reg[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dados_reg[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/DEC/sync_reg" type="logic">
+      <obj_property name="ElementShortName">sync_reg</obj_property>
+      <obj_property name="ObjectShortName">sync_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/manchester_tb/DEC/amostra" type="logic">
+      <obj_property name="ElementShortName">amostra</obj_property>
+      <obj_property name="ObjectShortName">amostra</obj_property>
+   </wvobject>
+</wave_config>

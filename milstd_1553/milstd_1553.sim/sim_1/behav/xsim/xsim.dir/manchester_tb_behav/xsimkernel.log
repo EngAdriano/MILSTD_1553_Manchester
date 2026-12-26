@@ -1,0 +1,7 @@
+Running: xsim.dir/manchester_tb_behav/xsimk.exe -simmode gui -wdb manchester_tb_behav.wdb -simrunnum 0 -socket 62669
+Design successfully loaded
+Design Loading Memory Usage: 28936 KB (Peak: 28936 KB)
+Design Loading CPU Usage: 499 ms
+Simulation completed
+Simulation Memory Usage: 29812 KB (Peak: 29812 KB)
+Simulation CPU Usage: 530 ms

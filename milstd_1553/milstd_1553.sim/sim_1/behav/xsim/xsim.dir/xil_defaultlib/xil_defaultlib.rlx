@@ -1,0 +1,11 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,uvm,,,,,,
+D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sim_1/new/condificador_manchester_tb.sv,1798303648,systemVerilog,,,,codificador_manchester_tb,,uvm,,,,,,
+D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sim_1/new/fila_transmissao_tb.sv,1798320918,systemVerilog,,,,fila_transmissao_tb,,uvm,,,,,,
+D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sim_1/new/manchester_tb.sv,1798308025,systemVerilog,,,,manchester_tb,,uvm,,,,,,
+D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sources_1/new/codificador_manchester.sv,1798303097,systemVerilog,,D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sources_1/new/decodificador_manchester.sv,,codificador_manchester,,uvm,,,,,,
+D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sources_1/new/decodificador_manchester.sv,1798320521,systemVerilog,,D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sources_1/new/fila_transmissao.sv,,decodificador_manchester,,uvm,,,,,,
+D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sources_1/new/fila_transmissao.sv,1798317855,systemVerilog,,D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sim_1/new/fila_transmissao_tb.sv,,fila_transmissao,,uvm,,,,,,

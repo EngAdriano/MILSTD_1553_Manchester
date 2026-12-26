@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../milstd_1553.srcs/sources_1/new/codificador_manchester.sv" \
+"../../../../milstd_1553.srcs/sources_1/new/decodificador_manchester.sv" \
+"../../../../milstd_1553.srcs/sources_1/new/fila_transmissao.sv" \
+"../../../../milstd_1553.srcs/sim_1/new/fila_transmissao_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
