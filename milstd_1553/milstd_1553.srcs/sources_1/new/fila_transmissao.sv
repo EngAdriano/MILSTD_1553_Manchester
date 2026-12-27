@@ -57,7 +57,17 @@ module fila_transmissao (
     logic req;
     logic ack;
 
+    //logic req_ff1, req_ff2;
+    //logic ack_ff1, ack_ff2;
+    
+    logic req, ack;
+
+    // Sincronizador: clk_d -> clk_m
+    (* ASYNC_REG = "TRUE" *)
     logic req_ff1, req_ff2;
+    
+    // Sincronizador: clk_m -> clk_d
+    (* ASYNC_REG = "TRUE" *)
     logic ack_ff1, ack_ff2;
 
     // =====================================

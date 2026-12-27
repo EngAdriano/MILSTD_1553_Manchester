@@ -1,0 +1,5 @@
+set_property SRC_FILE_INFO {cfile:D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/constrs_1/new/milstd_1553.xdc rfile:../../../milstd_1553.srcs/constrs_1/new/milstd_1553.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:55 export:INPUT save:INPUT read:READ} [current_design]
+set_max_delay 62.500 -datapath_only -from [get_cells -hierarchical -filter {NAME =~ FILA/quantidade_reg*}] -to [get_clocks clk_m]
+set_property src_info {type:XDC file:1 line:66 export:INPUT save:INPUT read:READ} [current_design]
+set_max_delay 62.500 -datapath_only -from [get_clocks clk_d] -to [get_pins -hierarchical -filter {NAME =~ FILA/bits_reg*/D}]

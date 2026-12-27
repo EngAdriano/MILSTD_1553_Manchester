@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1798381027">
+  <File Type="ROUTE-PWR" Name="milstd_1553_topo_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="milstd_1553_topo.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="milstd_1553_topo_power_summary_routed.pb"/>
+  <File Type="OPT-RQA-PB" Name="milstd_1553_topo_rqa_opted.pb"/>
+  <File Type="REPORTS-TCL" Name="milstd_1553_topo_reports.tcl"/>
+  <File Type="INIT-TIMING" Name="milstd_1553_topo_timing_summary_init.rpt"/>
+  <File Type="OPT-DCP" Name="milstd_1553_topo_opt.dcp"/>
+  <File Type="OPT-DRC" Name="milstd_1553_topo_drc_opted.rpt"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="milstd_1553_topo_methodology_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="milstd_1553_topo.hwdef"/>
+  <File Type="OPT-TIMING" Name="milstd_1553_topo_timing_summary_opted.rpt"/>
+  <File Type="PWROPT-DCP" Name="milstd_1553_topo_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="milstd_1553_topo_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="milstd_1553_topo_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="milstd_1553_topo_placed.dcp"/>
+  <File Type="PLACE-IO" Name="milstd_1553_topo_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="milstd_1553_topo_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="milstd_1553_topo_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="milstd_1553_topo_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="milstd_1553_topo_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="milstd_1553_topo_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="milstd_1553_topo_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BIN" Name="milstd_1553_topo.bin"/>
+  <File Type="PLACE-TIMING" Name="milstd_1553_topo_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="milstd_1553_topo_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="milstd_1553_topo_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="milstd_1553_topo_postplace_pwropt.dcp"/>
+  <File Type="BITSTR-MSK" Name="milstd_1553_topo.msk"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="milstd_1553_topo_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="milstd_1553_topo_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="milstd_1553_topo_drc_physopted.rpt"/>
+  <File Type="BITSTR-RBT" Name="milstd_1553_topo.rbt"/>
+  <File Type="PHYSOPT-TIMING" Name="milstd_1553_topo_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="milstd_1553_topo_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="milstd_1553_topo_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="milstd_1553_topo_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="milstd_1553_topo_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="milstd_1553_topo_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="milstd_1553_topo_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="milstd_1553_topo_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="milstd_1553_topo_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="milstd_1553_topo_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-RQS-PB" Name="milstd_1553_topo_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="milstd_1553_topo_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="milstd_1553_topo_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="milstd_1553_topo_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="milstd_1553_topo_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="milstd_1553_topo_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="milstd_1553_topo_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="milstd_1553_topo_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="milstd_1553_topo_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="milstd_1553_topo_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="milstd_1553_topo_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="milstd_1553_topo_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="milstd_1553_topo_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="milstd_1553_topo_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="milstd_1553_topo_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="milstd_1553_topo_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="milstd_1553_topo_bus_skew_postroute_physopted.rpt"/>
+  <File Type="BG-BIT" Name="milstd_1553_topo.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="milstd_1553_topo_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="milstd_1553_topo_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="milstd_1553_topo.nky"/>
+  <File Type="BITSTR-BMM" Name="milstd_1553_topo_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="milstd_1553_topo.mmi"/>
+  <File Type="PDI-FILE" Name="milstd_1553_topo.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="milstd_1553_topo_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="milstd_1553_topo_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="milstd_1553_topo.rcfi"/>
+  <File Type="CFI_FILE" Name="milstd_1553_topo.cfi"/>
+  <File Type="RNPI_FILE" Name="milstd_1553_topo.rnpi"/>
+  <File Type="NPI_FILE" Name="milstd_1553_topo.npi"/>
+  <File Type="RBD_FILE" Name="milstd_1553_topo.rbd"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="milstd_1553_topo.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="milstd_1553_topo.sysdef"/>
+  <File Type="BG-BGN" Name="milstd_1553_topo.bgn"/>
+  <File Type="BG-DRC" Name="milstd_1553_topo.drc"/>
+  <File Type="RDI-RDI" Name="milstd_1553_topo.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="milstd_1553_topo_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="milstd_1553_topo_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/codificador_manchester.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/decodificador_manchester.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/fila_transmissao.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/milstd_1553_topo.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="milstd_1553_topo"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/milstd_1553.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/milstd_1553_topo.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

@@ -1,44 +1,11 @@
 Time resolution is 1 ps
-
 ==============================
 TESTE 1: 1 palavras
 ==============================
-Palavra 0: dado=a500 sync=1 paridade=1
-Quantidade recebida correta
-
 ==============================
-TESTE 2: 3 palavras
+TESTE 1: 1 palavras
 ==============================
-Palavra 0: dado=a500 sync=1 paridade=1
-Palavra 1: dado=a501 sync=0 paridade=1
-Palavra 2: dado=a502 sync=0 paridade=1
-Quantidade recebida correta
-
+Palavra 0: ESP=a401 RX=a401 SYNC=1 PAR=1
 ==============================
-TESTE 3: 16 palavras
+TESTE 2: 2 palavras
 ==============================
-Palavra 0: dado=a500 sync=1 paridade=1
-Palavra 1: dado=a501 sync=0 paridade=1
-Palavra 2: dado=a502 sync=0 paridade=1
-Palavra 3: dado=a503 sync=0 paridade=1
-Palavra 4: dado=a504 sync=0 paridade=1
-Palavra 5: dado=a505 sync=0 paridade=1
-Palavra 6: dado=a506 sync=0 paridade=1
-Palavra 7: dado=a507 sync=0 paridade=1
-Palavra 8: dado=a508 sync=0 paridade=1
-Palavra 9: dado=a509 sync=0 paridade=1
-Palavra 10: dado=a50a sync=0 paridade=1
-Palavra 11: dado=a50b sync=0 paridade=1
-Palavra 12: dado=a50c sync=0 paridade=1
-Palavra 13: dado=a50d sync=0 paridade=1
-Palavra 14: dado=a50e sync=0 paridade=1
-Palavra 15: dado=a50f sync=0 paridade=1
-Quantidade recebida correta
-
-==============================
-RESULTADO FINAL
-Testes realizados: 3
-Total de erros: 0
-SIMULACAO CONCLUIDA COM SUCESSO
-==============================
-$finish called at time : 406250 ns : File "D:/CI_Inovador/Curso/logica_digital/trabalho_final/trabalho_final/milstd_1553/milstd_1553.srcs/sim_1/new/fila_transmissao_tb.sv" Line 315
